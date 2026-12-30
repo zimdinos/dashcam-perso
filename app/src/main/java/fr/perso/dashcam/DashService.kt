@@ -11,7 +11,7 @@ import android.provider.MediaStore
 import android.widget.Toast
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.ConcurrentCamera.SingleCameraConfig
-import androidx.camera.core.ExperimentalCameraProviderConfiguration
+import androidx.camera.lifecycle.ExperimentalCameraProviderConfiguration
 import androidx.camera.core.UseCaseGroup
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.video.*
